@@ -1,0 +1,19 @@
+{
+  "name": "99nights-server",
+  "version": "1.0.0",
+  "description": "Self-hosted server for 99 NIGHTS card game — static files + PeerJS signaling",
+  "main": "server.js",
+  "scripts": {
+    "start":    "node server.js",
+    "dev":      "NODE_ENV=development node server.js",
+    "prod":     "NODE_ENV=production node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "peer":    "^0.6.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "license": "MIT"
+}
